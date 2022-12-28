@@ -1,1 +1,5 @@
-### Automatic cutting machine for formers
+### Team introduction
+|Name|palce|Branch|Hobbies|Photo|
+|----|-----|------|-------|-----|
+
+
